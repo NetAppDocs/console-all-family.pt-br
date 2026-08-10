@@ -1,0 +1,15 @@
+---
+settings:
+  name: NetApp Console and NetApp Console local deployment
+  search: console-setup-admin, console-local
+  internal:
+    pdf_enabled: false
+  prod:
+    pdf_enabled: false
+    harmony_enabled: false
+    lipi_enabled: false
+  langs: pt-br,us-en,de-de,es-es,fr-fr,it-it,ja-jp,ko-kr,zh-cn,zh-tw
+sidebar:
+  entries:
+  - title: Saiba mais sobre a implantação local do NetApp Console
+    url: "/index.html"

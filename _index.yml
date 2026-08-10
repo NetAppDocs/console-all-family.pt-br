@@ -1,0 +1,35 @@
+---
+product-family:
+  title: NetApp Console e implantação local do NetApp Console
+  lead: NetApp oferece duas maneiras de executar sua plataforma de gerenciamento de
+    storage unificado com o NetApp Console e o NetApp Console local deployment. Ambas
+    compartilham uma base comum, mas diferem em arquitetura, conectividade, escopo
+    de recursos e modelo operacional.
+  summary: 'NetApp oferece duas maneiras de executar sua plataforma de gerenciamento
+    de storage unificado: NetApp Console e NetApp Console implantação local. Ambas
+    compartilham uma base comum, mas diferem em arquitetura, conectividade, escopo
+    de recursos e modelo operacional.'
+  sidebarlinks:
+  - title: Todos
+    tags: all
+    class: active
+  - title: NetApp Console
+    tags: console
+  - title: NetApp Console implantação local
+    tags: console-local
+  tiles:
+  - title: Saiba mais sobre o NetApp Console e a implantação local do NetApp Console
+    url: intro-family.html
+    summary: Compare a implantação local do NetApp Console com o NetApp Console.
+    tags: all, console, console-local
+  - title: NetApp Console
+    url: "../console-family/index.html"
+    summary: Saiba como o NetApp Console ajuda você a gerenciar seu ambiente de storage
+      de nuvem híbrida.
+    tags: console, all
+  - title: NetApp Console implantação local
+    url: "../console-local-family/index.html"
+    summary: Saiba como a implantação local do NetApp Console oferece às equipes gerenciamento
+      inteligente de frotas em ambientes locais a partir de um único plano de controle
+      seguro.
+    tags: console-local, all
