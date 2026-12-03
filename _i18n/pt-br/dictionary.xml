@@ -54,8 +54,6 @@
   <block id="e530c3842e1a5df5bdcfc6a55e8c5d48" category="sidebar">NetApp oferece duas maneiras de executar sua plataforma de gerenciamento de storage unificado: NetApp Console e NetApp Console implantação local. Ambas compartilham uma base comum, mas diferem em arquitetura, conectividade, escopo de recursos e modelo operacional.</block>
   <block id="4b52952752b150bbdc82bf93e2904205" category="sidebar">NetApp Console e implantação local do NetApp Console</block>
   <block id="b1c94ca2fbc3e78fc30069c8d0f01680" category="sidebar">Todos</block>
-  <block id="5d36c82351500fc236fe9d9691648f1a" category="sidebar">Saiba mais sobre o NetApp Console e a implantação local do NetApp Console</block>
-  <block id="5cd0a80889caa5e2b927a2adbed539cf" category="sidebar">Compare a implantação local do NetApp Console com o NetApp Console.</block>
   <block id="5a019da3367b24bc2b788313b9b9707e" category="sidebar">Saiba como o NetApp Console ajuda você a gerenciar seu ambiente de storage de nuvem híbrida.</block>
   <block id="7fcb017442ae9c2cb27559e9f3b952a7" category="sidebar">Saiba como a implantação local do NetApp Console oferece às equipes gerenciamento inteligente de frotas em ambientes locais a partir de um único plano de controle seguro.</block>
   <block id="e8823bef19fa13439f3ec13fdb71c5bb" category="sidebar">Saiba mais sobre a implantação local do NetApp Console</block>
@@ -80,4 +78,5 @@
   <block id="71a46466d77d0cd5d50207eac1b0c7fb" category="cell">Aplicativo do NetApp Console (acesso via internet ou máquina virtual)</block>
   <block id="9fa7efb17129a6005852b17bc36e6f80" category="cell">VM de implantação local do console</block>
   <block id="35002e1151d3e594f5c4f20b6a015e90" category="cell">O tráfego de gerenciamento permanece no seu ambiente, exceto por mensagens do AutoSupport, backups do Backup and Recovery para o Amazon S3 ou o Azure Blob Storage e solicitações para o endpoint do modelo de linguagem de grande porte que você configurar</block>
+  <block id="3400d2c376fc2e45791a142826cadb39" category="sidebar">Explore as diferenças entre a implantação local do NetApp Console e o NetApp Console.</block>
 </blocks>

@@ -12,8 +12,8 @@ summary: 'Compare o NetApp Console (SaaS) com a implantação local do NetApp Co
 :imagesdir: ./media/
 
 
-
-NOTE: Escolha o NetApp Console se você gerencia ambientes de nuvem e storage no local e deseja que a NetApp cuide da infraestrutura da plataforma. Escolha a implantação local do NetApp Console se você gerencia um grande ambiente de storage no local e precisa de gerenciamento de storage voltado a políticas e de tráfego de gerenciamento que permanece em sua própria infraestrutura.
+[role="lead"]
+Escolha o NetApp Console se você gerencia ambientes de nuvem e storage no local e deseja que a NetApp cuide da infraestrutura da plataforma. Escolha a implantação local do NetApp Console se você gerencia um grande ambiente de storage no local e precisa de gerenciamento de storage voltado a políticas e de tráfego de gerenciamento que permanece em sua própria infraestrutura.
 
 
 
