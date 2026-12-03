@@ -25,12 +25,12 @@ product-family:
     tags: all, console, console-local
   - title: Saiba mais sobre o NetApp Console
     url: "../console-family/index.html"
-    summary: Saiba como o NetApp Console ajuda você a gerenciar seu ambiente de storage
-      de nuvem híbrida.
+    summary: Descubra como o NetApp Console ajuda você a gerenciar seu ambiente de
+      storage de nuvem híbrida.
     tags: console, all
   - title: Saiba mais sobre a implantação local do NetApp Console
     url: "../console-local-family/index.html"
-    summary: Saiba como a implantação local do NetApp Console oferece às equipes gerenciamento
-      inteligente de frotas em ambientes locais a partir de um único plano de controle
-      seguro.
+    summary: Descubra como a implantação local do NetApp Console oferece às equipes
+      gerenciamento inteligente de frotas em ambientes on-premises a partir de um
+      único plano de controle seguro.
     tags: console-local, all
